@@ -1,0 +1,8 @@
+streamlit>=1.67
+scikit-learn
+matplotlib
+scipy
+pandas
+numpy
+pillow
+altair
